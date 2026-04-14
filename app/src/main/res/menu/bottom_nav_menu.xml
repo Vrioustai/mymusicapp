@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/nav_thu_vien"
+        android:icon="@drawable/ic_library_music" android:title="Thư viện" />
+
+    <item
+        android:id="@+id/nav_kham_pha"
+        android:icon="@drawable/ic_home" android:title="Khám phá" />
+
+    <item
+        android:id="@+id/nav_zingchart"
+        android:icon="@drawable/ic_bar_chart" android:title="#zingchart" />
+
+    <item
+        android:id="@+id/nav_phong_nhac"
+        android:icon="@drawable/ic_music_note" android:title="Phòng nhạc" />
+
+    <item
+        android:id="@+id/nav_ca_nhan"
+        android:icon="@drawable/ic_person" android:title="Cá nhân" />
+
+</menu>
